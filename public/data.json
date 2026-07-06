@@ -1,0 +1,52 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerType": "Batsman",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Medium",
+    "country": "India",
+    "rating": 9.8,
+    "price": 2500,
+    "image": "https://i.ibb.co.com/bxvyG28/kohli231007.webp"
+  },
+  {
+    "playerName": "Mushrafe Mortaza",
+    "playerType": "Bowler",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Fast",
+    "country": "Bangladesh",
+    "rating": 9.7,
+    "price": 2200,
+    "image": "https://i.ibb.co.com/5xfhFCRK/skysports-mushrafe-mortaza-4701556.webp"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerType": "All-Rounder",
+    "battingType": "Left-hand Bat",
+    "bowlingType": "Right-arm Fast Medium",
+    "country": "England",
+    "rating": 9.5,
+    "price": 2100,
+    "image": "https://i.ibb.co.com/ksb2R7Y2/licensed-image.webp"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerType": "Batsman",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Off Break",
+    "country": "Pakistan",
+    "rating": 9.4,
+    "price": 2000000,
+    "image": "https://i.ibb.co.com/9HP88JcM/licensed-image-1.webp"
+  },
+  {
+    "playerName": "Sakib Al Hasan",
+    "playerType": "All-Rounder",
+    "battingType": "Left-hand Bat",
+    "bowlingType": "Left-arm Off Break",
+    "country": "Bangladesh",
+    "rating": 9.6,
+    "price": 2300000,
+    "image": "https://i.ibb.co.com/ynQVdW6f/licensed-image-2.webp"
+  }
+]
