@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { FaUser } from "react-icons/fa";
 import { IoFlagSharp } from "react-icons/io5";
+import { toast } from "react-toastify";
 
 const Card = ({ player, setCoins, coins, selectedPlayer, setSelectedPlayer }) => {
 
@@ -14,11 +15,11 @@ const Card = ({ player, setCoins, coins, selectedPlayer, setSelectedPlayer }) =>
         if (newCoins >= 0){
             setCoins(newCoins);
         }else{
-            alert("You have not enough balance")
+            toast.error("You have not enough balance");
             return
         }
 
-        alert(`You are selected ${player.playerName}`);
+        toast(`You are selected ${player.playerName}`);
         setIsSelected(true);
         setSelectedPlayer([...selectedPlayer, player])
         };

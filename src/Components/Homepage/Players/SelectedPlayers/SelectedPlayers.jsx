@@ -1,6 +1,6 @@
 // import React from 'react';
-import { MdDelete } from "react-icons/md";
-import { FaUser } from "react-icons/fa";
+
+import SelectedPlayerTaken from "./SelectedPlayertaken/SelectedPlayertaken";
 
 const SelectedPlayers = ({ selectedPlayer, setSelectedPlayer, coins, setCoins }) => {
     // console.log(selectedPlayer);
@@ -16,19 +16,17 @@ const SelectedPlayers = ({ selectedPlayer, setSelectedPlayer, coins, setCoins })
     }
     return (
         <div className="space-y-4 my-4">
-            {
-                selectedPlayer.map((player, ind) => {
-                    return <div key={ind} className="flex justify-between items-center p-6 border rounded-xl ">
-                        <div className="flex items-center gap-4">
-                            <img src={player.image}alt={player.playerName}className="w-20 h-auto rounded-xl" />
-                            <div>
-                                <h2 className="flex items-center font-semibold text-xl gap-2"><FaUser />{player.playerName}</h2>
-                                <p>{player.playerType}</p>
-                            </div>
-                        </div>
-                        <button className="text-red-500" onClick={()=>handleDeletePlayer(player)}><MdDelete /></button>
+            {selectedPlayer.length === 0 ? (
+                <div className="flex flex-col justify-center items-center p-10">
+                    <h2 className="text-2xl font-semibold">No player selected yet</h2>
+                    <p>Go to available section and select the player</p>
+                </div>): 
+                (selectedPlayer.map((player, ind) => {
+                    return <div>
+                        <SelectedPlayerTaken key={ind} player={player} handleDeletePlayer = {handleDeletePlayer}></SelectedPlayerTaken>
                     </div>
-                })}
+                }))
+                }
         </div >
     );
 };
